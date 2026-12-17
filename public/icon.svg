@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 180 180">
+ <rect width="180" height="180" rx="34" fill="#e51d35"/>
+ <path d="M25 36h130v14H25z" fill="#fff" opacity=".25"/>
+ <text x="90" y="94" text-anchor="middle" font-family="Arial,sans-serif" font-size="48" font-weight="900" fill="#fff">1465</text>
+ <text x="90" y="125" text-anchor="middle" font-family="Arial,sans-serif" font-size="17" font-weight="700" letter-spacing="6" fill="#fff">ARENA</text>
+</svg>
